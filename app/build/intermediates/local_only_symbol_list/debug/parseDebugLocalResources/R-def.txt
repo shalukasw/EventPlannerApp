@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color primary
+color primary_dark
+color text_dark
+color white
+id addEventFragment
+id bottom_navigation
+id btn_delete
+id btn_edit
+id btn_pick_date
+id btn_save_event
+id et_location
+id et_title
+id eventListFragment
+id nav_graph
+id nav_host_fragment
+id recycler_events
+id spinner_category
+id tv_empty
+id tv_event_category
+id tv_event_datetime
+id tv_event_location
+id tv_event_title
+id tv_selected_date
+layout activity_main
+layout fragment_add_event
+layout fragment_event_list
+layout item_event
+menu bottom_nav_menu
+navigation nav_graph
+string app_name
+style Theme.EventPlannerApp
